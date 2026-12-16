@@ -4,8 +4,8 @@
 
 <br>
 
-[![SolvedAC tier](http://mazassumnida.wtf/api/generate_badge?handle=caelo)](https://solved.ac/luciaholic)
-[![mazandi profile](http://mazandi.herokuapp.com/api?handle=caelo&theme=warm)](https://solved.ac/luciaholic)
+[![SolvedAC tier](http://mazassumnida.wtf/api/generate_badge?handle=CAELO)](https://solved.ac/luciaholic)
+[![mazandi profile](http://mazandi.herokuapp.com/api?handle=CAELO&theme=warm)](https://solved.ac/luciaholic)
 [![CodeForces Profile](https://cf.leed.at?id=CAELO)](https://codeforces.com/profile/CAELO)
 [![Atcoder Profile](https://atcoder-badge.kro.kr?id=CAELO)](https://atcoder.jp/users/CAELO)
 [![LeetCode Stats](https://leetcard.jacoblin.cool/CAEL0?theme=nord&font=ABeeZee&ext=contest)](https://leetcode.com/u/CAEL0/)
