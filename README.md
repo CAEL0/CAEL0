@@ -4,7 +4,7 @@
 
 <br>
 
-[![SolvedAC tier](http://mazassumnida.wtf/api/v2/generate_badge?boj=luciaholic)](https://solved.ac/luciaholic)
+[![SolvedAC tier](http://mazassumnida.wtf/api/generate_badge?handle=luciaholic)](https://solved.ac/luciaholic)
 [![mazandi profile](http://mazandi.herokuapp.com/api?handle=luciaholic&theme=warm)](https://solved.ac/luciaholic)
 [![CodeForces Profile](https://cf.leed.at?id=CAELO)](https://codeforces.com/profile/CAELO)
 [![Atcoder Profile](https://atcoder-badge.kro.kr?id=CAELO)](https://atcoder.jp/users/CAELO)
